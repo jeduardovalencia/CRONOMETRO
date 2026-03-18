@@ -1,0 +1,108 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+  text-align: center;
+}
+
+.title {
+  font-size: 40px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #bbb;
+  margin-bottom: 30px;
+}
+
+/* CARDS */
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* DISPLAY */
+.display {
+  font-size: 70px;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #00ffcc;
+}
+
+/* ESTADO */
+.estado {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+/* BOTONES */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.start {
+  background: #00c853;
+}
+
+.reset {
+  background: #ff5252;
+}
+
+.test {
+  background: #2979ff;
+  margin-top: 20px;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* OBSERVADORES */
+.observers {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.observer {
+  background: rgba(255,255,255,0.1);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* RESULTADOS */
+.results {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.box {
+  flex: 1;
+  background: rgba(255,255,255,0.08);
+  padding: 15px;
+  border-radius: 10px;
+}
